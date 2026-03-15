@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>My Profile</h2>
+
+<img src="{{url_for('static',filename='uploads/photo/'+user.photo)}}"
+width="150">
+
+<p><b>Name:</b> {{user.username}}</p>
+<p><b>Email:</b> {{user.email}}</p>
+<p><b>Skills:</b> {{user.skills}}</p>
+<p><b>Experience:</b> {{user.experience}}</p>
+
+<a href="{{url_for('static',filename='uploads/resume/'+user.resume)}}"
+class="btn btn-primary">Download Resume</a>
+
+{% endblock %}

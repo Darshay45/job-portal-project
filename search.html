@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Search Jobs</h2>
+
+<form method="get" action="/search">
+
+<input class="form-control" name="location" placeholder="Location"><br>
+
+<input class="form-control" name="company" placeholder="Company"><br>
+
+<button class="btn btn-primary">Search</button>
+
+</form>
+
+<hr>
+
+{% for job in jobs %}
+
+<div class="card mt-3">
+
+<div class="card-body">
+
+<h4>{{job.title}}</h4>
+
+<p>{{job.company}}</p>
+
+<p>{{job.location}}</p>
+
+<a href="/apply/{{job.id}}" class="btn btn-success">Apply</a>
+
+</div>
+
+</div>
+
+{% endfor %}
+
+{% endblock %}

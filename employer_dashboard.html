@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Employer Dashboard</h2>
+
+<a href="/post_job" class="btn btn-success">Post New Job</a>
+
+<hr>
+
+{% for job in jobs %}
+
+<div class="card mt-3">
+
+<div class="card-body">
+
+<h4>{{job.title}}</h4>
+
+<p>{{job.location}}</p>
+
+<p>{{job.salary}}</p>
+
+</div>
+
+</div>
+
+{% endfor %}
+
+{% endblock %}

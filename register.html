@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Register</h2>
+
+<form method="post" enctype="multipart/form-data">
+
+<input class="form-control" name="username" placeholder="Name"><br>
+
+<input class="form-control" name="email" placeholder="Email"><br>
+
+<input class="form-control" name="password" type="password" placeholder="Password"><br>
+
+<select class="form-control" name="role">
+<option value="jobseeker">Job Seeker</option>
+<option value="employer">Employer</option>
+</select><br>
+
+<input class="form-control" name="skills" placeholder="Skills"><br>
+
+<input class="form-control" name="experience" placeholder="Experience"><br>
+
+<label>Upload Resume</label>
+<input class="form-control" type="file" name="resume"><br>
+
+<label>Upload Photo</label>
+<input class="form-control" type="file" name="photo"><br>
+
+<button class="btn btn-success">Register</button>
+
+</form>
+
+{% endblock %}

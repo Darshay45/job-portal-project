@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="text-center">
+
+<img src="{{url_for('static',filename='images/hiring.jpg')}}"
+class="img-fluid mb-4">
+
+<h2>Find Your Dream Job</h2>
+
+<p>Search and apply for the best jobs.</p>
+
+</div>
+
+<a href="/search" class="btn btn-primary">Search Jobs</a>
+
+<hr>
+
+{% for job in jobs %}
+
+<div class="card mt-3">
+
+<div class="card-body">
+
+<h4>{{job.title}}</h4>
+
+<p>{{job.description}}</p>
+
+<p><b>{{job.company}}</b></p>
+
+<p>{{job.location}}</p>
+
+<a href="/apply/{{job.id}}" class="btn btn-success">Apply</a>
+
+</div>
+
+</div>
+
+{% endfor %}
+
+{% endblock %}
